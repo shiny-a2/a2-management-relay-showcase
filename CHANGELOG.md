@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.1.1 · 21 December 2026
+
+A team can now resume work in an inactive conversation without starting a second one. The relay checks that the last task finished and the recipient still matches. If a decision is pending or the conversation has changed, it keeps the handoff on hold.
+
 ## 2.1.0 · 21 December 2026
 
 The first public overview covers three changes to the review process.

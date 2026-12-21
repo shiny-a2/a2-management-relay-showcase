@@ -8,6 +8,10 @@ Suppose a team fixes a page that shows the wrong result count. The reviewer chec
 
 After publication, the team compares the live page with the reviewed version and checks the result on desktop and mobile. The release record keeps the outcome and a way back to the previous version. If delivery is uncertain, the team checks the original attempt before repeating it.
 
+## Resuming a conversation
+
+Version 2.1.1 checks the recipient and the last completed task before the team resumes a handoff. This avoids duplicate conversations while keeping approval requests visible.
+
 ## What changed in 2.1.0
 
 - Pending decisions stay visible while a team waits for approval.
