@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.2.1 · 21 December 2026
+
+A reviewer can tell whether a task was delivered before a tool requested permission. The team can resolve the issue without assigning the same work twice.
+
 ## 2.2.0 · 21 December 2026
 
 A stalled review no longer forces the team to repeat completed work. A second reviewer can check the same files, and the original request stays visible in the record. A release still needs a rollback plan and a check of the published result.
