@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.3.1 · 21 December 2026
+
+The project overview now recognizes a verified private release without asking the team for a public announcement. If either review record goes missing or changes, the release goes back on the checklist.
+
 ## 2.3.0 · 21 December 2026
 
 A private release has its own approval record. The team checks the backup and rehearses recovery before switching versions. A separate reviewer then checks the running version and who can reach it. An earlier review cannot close a later release.
