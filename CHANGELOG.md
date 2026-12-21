@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.3.0 · 21 December 2026
+
+A private release has its own approval record. The team checks the backup and rehearses recovery before switching versions. A separate reviewer then checks the running version and who can reach it. An earlier review cannot close a later release.
+
 ## 2.2.1 · 21 December 2026
 
 A reviewer can tell whether a task was delivered before a tool requested permission. The team can resolve the issue without assigning the same work twice.
