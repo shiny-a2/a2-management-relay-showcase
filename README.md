@@ -1,0 +1,17 @@
+# A2 Management Relay
+
+A small project operations tool for teams that need to track work across several products. It keeps the reason for a decision alongside the next action and helps a reviewer tell what still needs attention.
+
+## A release in practice
+
+Suppose a team fixes a page that shows the wrong result count. The reviewer checks the proposed change against the last valid page and an empty page. If the code changes after review, the release goes back for another check.
+
+After publication, the team compares the live page with the reviewed version and checks the result on desktop and mobile. The release record keeps the outcome and a way back to the previous version. If delivery is uncertain, the team checks the original attempt before repeating it.
+
+## What changed in 2.1.0
+
+- Pending decisions stay visible while a team waits for approval.
+- Related reviews can be recorded together. A conflicting edit stops the update so the reviewer can resolve it.
+- A missed routine check is easier to spot during quiet periods.
+
+[Read the release notes](CHANGELOG.md)
