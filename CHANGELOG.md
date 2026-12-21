@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.2.0 · 21 December 2026
+
+A stalled review no longer forces the team to repeat completed work. A second reviewer can check the same files, and the original request stays visible in the record. A release still needs a rollback plan and a check of the published result.
+
 ## 2.1.1 · 21 December 2026
 
 A team can now resume work in an inactive conversation without starting a second one. The relay checks that the last task finished and the recipient still matches. If a decision is pending or the conversation has changed, it keeps the handoff on hold.

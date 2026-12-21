@@ -2,6 +2,10 @@
 
 A small project operations tool for teams that need to track work across several products. It keeps the reason for a decision alongside the next action and helps a reviewer tell what still needs attention.
 
+## When a review stalls
+
+If a reviewer cannot open a test page, another reviewer can check the same version. The team keeps both records and can see who actually verified the result. Changing the files invalidates the review.
+
 ## A release in practice
 
 Suppose a team fixes a page that shows the wrong result count. The reviewer checks the proposed change against the last valid page and an empty page. If the code changes after review, the release goes back for another check.
