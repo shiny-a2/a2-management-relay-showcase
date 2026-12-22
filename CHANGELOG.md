@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.4.0 · 22 December 2026
+
+A busy project could fill the review list while other teams waited. The list now makes room for different teams and shows pending checks separately from work that can proceed. Reviewers can revisit older records and see when a check was delayed, even if no work was running. Two teams can sign off on the same local revision without publishing it.
+
 ## 2.3.1 · 21 December 2026
 
 The project overview now recognizes a verified private release without asking the team for a public announcement. If either review record goes missing or changes, the release goes back on the checklist.

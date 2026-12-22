@@ -2,6 +2,10 @@
 
 A small project operations tool for teams that need to track work across several products. It keeps the reason for a decision alongside the next action and helps a reviewer tell what still needs attention.
 
+## Review continuity in 2.4.0
+
+The review list keeps the oldest due item visible and brings forward work from other projects. A missed check stays visible after the next successful run. When a team resumes work, it can verify what already happened before assigning another task.
+
 ## When a review stalls
 
 If a reviewer cannot open a test page, another reviewer can check the same version. The team keeps both records and can see who actually verified the result. Changing the files invalidates the review.
