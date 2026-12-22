@@ -2,6 +2,10 @@
 
 A small project operations tool for teams that need to track work across several products. It keeps the reason for a decision alongside the next action and helps a reviewer tell what still needs attention.
 
+## Reviews during a long task in 2.4.1
+
+A team can see when the next review is due during a long task. This helps it check unfinished work before starting another assignment. Reading the overview leaves the review time unchanged.
+
 ## Review continuity in 2.4.0
 
 The review list keeps the oldest due item visible and brings forward work from other projects. A missed check stays visible after the next successful run. When a team resumes work, it can verify what already happened before assigning another task.
