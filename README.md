@@ -2,6 +2,10 @@
 
 A small project operations tool for teams that need to track work across several products. It keeps the reason for a decision alongside the next action and helps a reviewer tell what still needs attention.
 
+## Keeping reviews together in 2.5.0
+
+A team can record approved work for the next available time and choose two reviewers. If the author makes a correction, both reviewers check the revised files. A repeated failure goes back to the coordinator for investigation.
+
 ## Reviews during a long task in 2.4.1
 
 A team can see when the next review is due during a long task. This helps it check unfinished work before starting another assignment. Reading the overview leaves the review time unchanged.

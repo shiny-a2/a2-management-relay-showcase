@@ -1,5 +1,9 @@
 # Release notes
 
+## 2.5.0 · 22 December 2026
+
+A task scheduled for later stays visible in the queue. Reviewers check the same version, so a delivery cannot rely on approval of an older file. Teams can follow a correction through review and still see whether the result has been verified after release.
+
 ## 2.4.1 · 22 December 2026
 
 A team can see when the next review is due during a long task. This helps it check unfinished work before starting another assignment. Reading the overview leaves the review time unchanged.
